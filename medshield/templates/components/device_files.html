@@ -1,0 +1,18 @@
+<section class="card">
+  <h3>1. OS Command Injection &amp; 2. Folder Path Traversal</h3>
+  <div class="cia">CIA+ Services: Integrity, Confidentiality, Availability, Authorization</div>
+
+  <form method="post" action="/action/os?mode={{ mode }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Medical Gateway IPv4 Check (heartbeat):</label>
+    <input name="target_host" value="10.20.1.10 &amp; echo EXPLOITED_SHELL_RCE">
+    <button type="submit" class="preset-atk">Run Device Check</button>
+  </form>
+
+  <form method="post" action="/action/file?mode={{ mode }}" class="form-spaced-md">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Patient Lab Report Filename (patient_labs/):</label>
+    <input name="filename" value="../hospital_secrets/master_db_credentials.env">
+    <button type="submit" class="preset-atk">Read Lab File</button>
+  </form>
+</section>

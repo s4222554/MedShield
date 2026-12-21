@@ -1,0 +1,2015 @@
+{
+  "version": "2.3.0",
+  "summary": {
+    "title": "MedShield Hospital Portal",
+    "owner": "Ngoc Nam",
+    "description": "MedShield Hospital Portal Defense-in-Depth STRIDE Threat Model across five security attacks and cryptographic audit controls.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "MedShield STRIDE DFD",
+        "diagramType": "STRIDE",
+        "placeholder": "MedShield Hospital Portal STRIDE Data Flow Diagram",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.3.0",
+        "cells": [
+          {
+            "position": {
+              "x": 20,
+              "y": 20
+            },
+            "size": {
+              "width": 370,
+              "height": 885
+            },
+            "attrs": {
+              "body": {
+                "rx": 4,
+                "ry": 4,
+                "stroke": "#000000",
+                "strokeWidth": 2.2,
+                "strokeDasharray": "10 5",
+                "fill": "transparent",
+                "fillOpacity": 0
+              },
+              "label": {
+                "text": "TB1: Untrusted External Network",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold",
+                "textAnchor": "start",
+                "textVerticalAnchor": "top",
+                "refX": 14,
+                "refY": 12
+              },
+              "text": {
+                "text": "TB1: Untrusted External Network",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -50,
+            "id": "tb-1",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "TB1: Untrusted External Network",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 525,
+              "y": 20
+            },
+            "size": {
+              "width": 430,
+              "height": 885
+            },
+            "attrs": {
+              "body": {
+                "rx": 4,
+                "ry": 4,
+                "stroke": "#000000",
+                "strokeWidth": 2.2,
+                "strokeDasharray": "10 5",
+                "fill": "transparent",
+                "fillOpacity": 0
+              },
+              "label": {
+                "text": "TB2: Web and ML Screening Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold",
+                "textAnchor": "start",
+                "textVerticalAnchor": "top",
+                "refX": 14,
+                "refY": 12
+              },
+              "text": {
+                "text": "TB2: Web and ML Screening Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -50,
+            "id": "tb-2",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "TB2: Web and ML Screening Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 1090,
+              "y": 20
+            },
+            "size": {
+              "width": 755,
+              "height": 455
+            },
+            "attrs": {
+              "body": {
+                "rx": 4,
+                "ry": 4,
+                "stroke": "#000000",
+                "strokeWidth": 2.2,
+                "strokeDasharray": "10 5",
+                "fill": "transparent",
+                "fillOpacity": 0
+              },
+              "label": {
+                "text": "TB3: OS and Confined Lab File Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold",
+                "textAnchor": "start",
+                "textVerticalAnchor": "top",
+                "refX": 14,
+                "refY": 12
+              },
+              "text": {
+                "text": "TB3: OS and Confined Lab File Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -50,
+            "id": "tb-3",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "TB3: OS and Confined Lab File Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 1090,
+              "y": 505
+            },
+            "size": {
+              "width": 755,
+              "height": 400
+            },
+            "attrs": {
+              "body": {
+                "rx": 4,
+                "ry": 4,
+                "stroke": "#000000",
+                "strokeWidth": 2.2,
+                "strokeDasharray": "10 5",
+                "fill": "transparent",
+                "fillOpacity": 0
+              },
+              "label": {
+                "text": "TB4: Encrypted Data and Signed Log Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold",
+                "textAnchor": "start",
+                "textVerticalAnchor": "top",
+                "refX": 14,
+                "refY": 12
+              },
+              "text": {
+                "text": "TB4: Encrypted Data and Signed Log Boundary",
+                "fill": "#000000",
+                "fontSize": 21.5,
+                "fontWeight": "bold"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -50,
+            "id": "tb-4",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "TB4: Encrypted Data and Signed Log Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 38,
+              "y": 165
+            },
+            "size": {
+              "width": 335,
+              "height": 200
+            },
+            "attrs": {
+              "text": {
+                "text": "[Actor] Clinician / Staff\nBrowser\nLogins, Notes, Search,\nDevice Checks | STRIDE:\nSpoofing, Tampering (XSS/SQLi)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "label": {
+                "text": "[Actor] Clinician / Staff\nBrowser\nLogins, Notes, Search,\nDevice Checks | STRIDE:\nSpoofing, Tampering (XSS/SQLi)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "body": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "strokeDasharray": "",
+                "fill": "#ffffff",
+                "fillOpacity": 1
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f03fd001-477a-4049-b649-1f49eaff9018"
+                },
+                {
+                  "group": "right",
+                  "id": "e747019f-4660-432c-b34c-b9e7d8357614"
+                },
+                {
+                  "group": "bottom",
+                  "id": "75451ad2-0e02-4638-8cad-393e9121d305"
+                },
+                {
+                  "group": "left",
+                  "id": "b4688c92-33db-4f99-a664-28e3284d68b2"
+                }
+              ]
+            },
+            "id": "actor-clinician",
+            "data": {
+              "name": "[Actor] Clinician / Staff\nBrowser\nLogins, Notes, Search,\nDevice Checks | STRIDE:\nSpoofing, Tampering (XSS/SQLi)",
+              "description": "",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-1",
+                  "title": "Credential Stuffing & Session Cookie Theft",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Automated password guesses or XSS cookie theft impersonates doctors.",
+                  "mitigation": "5-attempt sliding-window lockout + 100,000-round salted PBKDF2 + HttpOnly/SameSite cookies.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 38,
+              "y": 605
+            },
+            "size": {
+              "width": 335,
+              "height": 185
+            },
+            "attrs": {
+              "text": {
+                "text": "[Actor] External Referral Source\nSubmitted Clinic & Billing URLs\nSTRIDE: Spoofing\n(Phishing, Stuffing)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "label": {
+                "text": "[Actor] External Referral Source\nSubmitted Clinic & Billing URLs\nSTRIDE: Spoofing\n(Phishing, Stuffing)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "body": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "strokeDasharray": "",
+                "fill": "#ffffff",
+                "fillOpacity": 1
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "51635dbd-6ff6-4364-9a9c-1d5f540f250a"
+                },
+                {
+                  "group": "right",
+                  "id": "97223b5a-2d6d-434e-a4bf-f99edab265a0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "0b4a1fe3-f1ed-4935-b34f-29b5fa94b76b"
+                },
+                {
+                  "group": "left",
+                  "id": "e439a081-f80d-4a4a-b326-a8184e24dc28"
+                }
+              ]
+            },
+            "id": "actor-referral",
+            "data": {
+              "name": "[Actor] External Referral Source\nSubmitted Clinic & Billing URLs\nSTRIDE: Spoofing\n(Phishing, Stuffing)",
+              "description": "",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-2",
+                  "title": "Deceptive Phishing Referral Links",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "External referral URLs lure hospital staff into fake login pages.",
+                  "mitigation": "30-feature scikit-learn Logistic Regression check (11,055 records) with Least Agency quarantine.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 545,
+              "y": 70
+            },
+            "size": {
+              "width": 390,
+              "height": 390
+            },
+            "attrs": {
+              "text": {
+                "text": "(P1) Flask Web & Login Gateway\nLBYL Validation, HTML Escaping,\nNonce CSP, HttpOnly Cookies,\nForm Tokens, 5-Try Lockout\nSTRIDE: S, T, I, D, E\n(XSS & Brute Force)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "label": {
+                "text": "(P1) Flask Web & Login Gateway\nLBYL Validation, HTML Escaping,\nNonce CSP, HttpOnly Cookies,\nForm Tokens, 5-Try Lockout\nSTRIDE: S, T, I, D, E\n(XSS & Brute Force)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "body": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "strokeDasharray": "",
+                "fill": "#f2f2f2",
+                "fillOpacity": 1
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "043651fc-f761-4a8b-aa51-054a07586a69"
+                },
+                {
+                  "group": "right",
+                  "id": "38bb76a3-1ad6-44c0-9958-b3243f947810"
+                },
+                {
+                  "group": "bottom",
+                  "id": "be69001b-445e-4162-9f3b-33089e42d3a2"
+                },
+                {
+                  "group": "left",
+                  "id": "dfaa1b09-82c0-4289-aaf5-d0b821d7ce1b"
+                }
+              ]
+            },
+            "id": "proc-p1",
+            "data": {
+              "name": "(P1) Flask Web & Login Gateway\nLBYL Validation, HTML Escaping,\nNonce CSP, HttpOnly Cookies,\nForm Tokens, 5-Try Lockout\nSTRIDE: S, T, I, D, E\n(XSS & Brute Force)",
+              "description": "",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-3",
+                  "title": "Persistent, Reflected, and DOM-Based XSS",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Injected scripts execute in clinician browsers to alter notes or expose data.",
+                  "mitigation": "LBYL tag rejection + Jinja2/html.escape encoding + per-request nonce CSP + textContent updates.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "privilegeLevel": "",
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true
+            }
+          },
+          {
+            "position": {
+              "x": 545,
+              "y": 505
+            },
+            "size": {
+              "width": 390,
+              "height": 390
+            },
+            "attrs": {
+              "text": {
+                "text": "(P2) ML Phishing Link Classifier\n30-Feature URL Extraction +\nLogistic Regression\n11,055 Records, Least Agency\nQuarantine | STRIDE: S, D\n(False Positives / Evasion)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "label": {
+                "text": "(P2) ML Phishing Link Classifier\n30-Feature URL Extraction +\nLogistic Regression\n11,055 Records, Least Agency\nQuarantine | STRIDE: S, D\n(False Positives / Evasion)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "body": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "strokeDasharray": "",
+                "fill": "#f2f2f2",
+                "fillOpacity": 1
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "bbd3bd1e-2b77-448e-8f3f-789c88959f65"
+                },
+                {
+                  "group": "right",
+                  "id": "491fa2d5-4834-4956-a430-41a7e521a39d"
+                },
+                {
+                  "group": "bottom",
+                  "id": "b3706c4a-14fc-4c8f-8962-bb8d7abb9fb2"
+                },
+                {
+                  "group": "left",
+                  "id": "79cbdd7c-3a38-4b71-9301-bd97ceb22b13"
+                }
+              ]
+            },
+            "id": "proc-p2",
+            "data": {
+              "name": "(P2) ML Phishing Link Classifier\n30-Feature URL Extraction +\nLogistic Regression\n11,055 Records, Least Agency\nQuarantine | STRIDE: S, D\n(False Positives / Evasion)",
+              "description": "",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-4",
+                  "title": "False-Positive Referral Disruption",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Over-autonomous blocking could discard valid partner clinic referrals.",
+                  "mitigation": "Least Agency quarantine flags suspicious links for staff review without deleting messages.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "privilegeLevel": "",
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true
+            }
+          },
+          {
+            "position": {
+              "x": 1110,
+              "y": 70
+            },
+            "size": {
+              "width": 385,
+              "height": 385
+            },
+            "attrs": {
+              "text": {
+                "text": "(P3) OS Device & File Service\nApproved IPv4 List, shell=False,\n2s Limit, LAB-0000.txt Rule +\nPath.resolve() Check\nSTRIDE: I, D, E\n(Cmd Inject & Traversal)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "label": {
+                "text": "(P3) OS Device & File Service\nApproved IPv4 List, shell=False,\n2s Limit, LAB-0000.txt Rule +\nPath.resolve() Check\nSTRIDE: I, D, E\n(Cmd Inject & Traversal)",
+                "fill": "#000000",
+                "fontSize": 19.5
+              },
+              "body": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "strokeDasharray": "",
+                "fill": "#f2f2f2",
+                "fillOpacity": 1
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "9f06a319-2c4d-4fd9-9dbe-2b2bcd058c1f"
+                },
+                {
+                  "group": "right",
+                  "id": "d08d9eed-c195-4d18-8af1-2fd4e60f9d59"
+                },
+                {
+                  "group": "bottom",
+                  "id": "280f1d40-ce51-4a8e-8149-c20d5f3abc8e"
+                },
+                {
+                  "group": "left",
+                  "id": "60b94521-4fce-47df-b5c3-4d2586708ad6"
+                }
+              ]
+            },
+            "id": "proc-p3",
+            "data": {
+              "name": "(P3) OS Device & File Service\nApproved IPv4 List, shell=False,\n2s Limit, LAB-0000.txt Rule +\nPath.resolve() Check\nSTRIDE: I, D, E\n(Cmd Inject & Traversal)",
+              "description": "",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-5",
+                  "title": "OS Shell and Command Injection",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Appended shell symbols execute unauthorized server commands.",
+                  "mitigation": "IPv4Address validation + hospital IP allowlist + subprocess.run(shell=False, timeout=2.0).",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "privilegeLevel": "",
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true
+            }
+          },
+          {
+            "position": {
+              "x": 1540,
+              "y": 170
+            },
+            "size": {
+              "width": 285,
+              "height": 185
+            },
+            "attrs": {
+              "text": {
+                "text": "[D1] Confined Lab Folder\npatient_labs/ Reports Only\nSTRIDE: I, T\n(Path Escape)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "label": {
+                "text": "[D1] Confined Lab Folder\npatient_labs/ Reports Only\nSTRIDE: I, T\n(Path Escape)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "topLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              },
+              "bottomLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "43abf1e0-cbab-4e23-93e3-b3dd0a54679f"
+                },
+                {
+                  "group": "right",
+                  "id": "5cb47c30-c444-43b2-87ca-8889533c0fb5"
+                },
+                {
+                  "group": "bottom",
+                  "id": "df32e215-2290-4fb5-ae9e-aee6242bc0e6"
+                },
+                {
+                  "group": "left",
+                  "id": "8c3c9bc8-15b2-49c2-8e37-a368e32ffca0"
+                }
+              ]
+            },
+            "id": "store-d1",
+            "data": {
+              "name": "[D1] Confined Lab Folder\npatient_labs/ Reports Only\nSTRIDE: I, T\n(Path Escape)",
+              "description": "",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-6",
+                  "title": "Folder Path Traversal",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "../ sequences escape patient_labs to read private server secrets.",
+                  "mitigation": "^LAB-[0-9]{4}\\.txt$ regex + canonical Path.resolve().is_relative_to() check.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": true,
+              "isEncrypted": true,
+              "isSigned": false
+            }
+          },
+          {
+            "position": {
+              "x": 1115,
+              "y": 555
+            },
+            "size": {
+              "width": 680,
+              "height": 155
+            },
+            "attrs": {
+              "text": {
+                "text": "[D2] SQLite EHR & Credentials Database\nParameterized Queries, Read-Only Authorizer,\nSalted PBKDF2, AES Diagnoses\nSTRIDE: S, T, I (SQL Injection & Raw Backup Exposure)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "label": {
+                "text": "[D2] SQLite EHR & Credentials Database\nParameterized Queries, Read-Only Authorizer,\nSalted PBKDF2, AES Diagnoses\nSTRIDE: S, T, I (SQL Injection & Raw Backup Exposure)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "topLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              },
+              "bottomLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "c589b7d4-94ee-4539-baaf-323b15906152"
+                },
+                {
+                  "group": "right",
+                  "id": "852b628f-cd25-49c6-941c-e66be36719af"
+                },
+                {
+                  "group": "bottom",
+                  "id": "5449c548-2e41-4bc8-a6d0-4ff48ae63f4d"
+                },
+                {
+                  "group": "left",
+                  "id": "26ff4863-d0f9-475a-81ab-a56fdbd9181f"
+                }
+              ]
+            },
+            "id": "store-d2",
+            "data": {
+              "name": "[D2] SQLite EHR & Credentials Database\nParameterized Queries, Read-Only Authorizer,\nSalted PBKDF2, AES Diagnoses\nSTRIDE: S, T, I (SQL Injection & Raw Backup Exposure)",
+              "description": "",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-7",
+                  "title": "SQL Injection & Raw Backup Leak",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Tautology login bypass, UNION dumps, or leaked .db backups expose diagnoses.",
+                  "mitigation": "Parameterized '?' queries + read-only set_authorizer callback + Fernet AES field encryption.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": true,
+              "isEncrypted": true,
+              "isSigned": false
+            }
+          },
+          {
+            "position": {
+              "x": 1115,
+              "y": 735
+            },
+            "size": {
+              "width": 680,
+              "height": 155
+            },
+            "attrs": {
+              "text": {
+                "text": "[D3] Tamper-Evident Security Audit Log\nAppend-Only SHA3-256 Hash Chain +\nRSA-2048 Digital Signatures\nSTRIDE: Repudiation (Insider Log Edits or Deletion)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "label": {
+                "text": "[D3] Tamper-Evident Security Audit Log\nAppend-Only SHA3-256 Hash Chain +\nRSA-2048 Digital Signatures\nSTRIDE: Repudiation (Insider Log Edits or Deletion)",
+                "fill": "#000000",
+                "fontSize": 20
+              },
+              "topLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              },
+              "bottomLine": {
+                "stroke": "#000000",
+                "strokeWidth": 2.5,
+                "strokeDasharray": ""
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#333333",
+                      "strokeWidth": 1,
+                      "fill": "#ffffff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "56d85097-472a-4cba-9709-10d8528e6523"
+                },
+                {
+                  "group": "right",
+                  "id": "97525581-2495-488f-80f2-cb63ac5d881d"
+                },
+                {
+                  "group": "bottom",
+                  "id": "54583430-6357-4c28-abee-bebb8c98905a"
+                },
+                {
+                  "group": "left",
+                  "id": "1a2fb07d-49c1-413a-8228-d8adc5075602"
+                }
+              ]
+            },
+            "id": "store-d3",
+            "data": {
+              "name": "[D3] Tamper-Evident Security Audit Log\nAppend-Only SHA3-256 Hash Chain +\nRSA-2048 Digital Signatures\nSTRIDE: Repudiation (Insider Log Edits or Deletion)",
+              "description": "",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [
+                {
+                  "id": "t-8",
+                  "title": "Insider Audit Log Tampering",
+                  "status": "Mitigated",
+                  "severity": "High",
+                  "type": "Repudiation",
+                  "description": "Compromised administrator alters SQLite rows to hide unauthorized views.",
+                  "mitigation": "SHA3-256 prev_hash chain + RSA-2048 PSS signature verification across all rows.",
+                  "modelType": "STRIDE"
+                }
+              ],
+              "hasOpenThreats": false,
+              "isALog": true,
+              "storesCredentials": false,
+              "isEncrypted": true,
+              "isSigned": true
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF1: HTTPS\nRequests",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF1: HTTPS\nRequests",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF1: HTTPS\nRequests",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df1",
+            "source": {
+              "cell": "actor-clinician"
+            },
+            "target": {
+              "cell": "proc-p1"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF2: External\nURLs",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF2: External\nURLs",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF2: External\nURLs",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df2",
+            "source": {
+              "cell": "actor-referral"
+            },
+            "target": {
+              "cell": "proc-p2"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF3: URL Risk Check &\nQuarantine Status",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF3: URL Risk Check &\nQuarantine Status",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF3: URL Risk Check &\nQuarantine Status",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df3",
+            "source": {
+              "cell": "proc-p1"
+            },
+            "target": {
+              "cell": "proc-p2"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF4: Validated IP /\nFile ID",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF4: Validated IP /\nFile ID",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF4: Validated IP /\nFile ID",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df4",
+            "source": {
+              "cell": "proc-p1"
+            },
+            "target": {
+              "cell": "proc-p3"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "",
+                    "fill": "transparent",
+                    "fontSize": 1,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "",
+                    "fill": "transparent",
+                    "fontSize": 1
+                  },
+                  "labelBody": {
+                    "fill": "transparent",
+                    "strokeWidth": 0
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df4b",
+            "source": {
+              "cell": "proc-p3"
+            },
+            "target": {
+              "cell": "store-d1"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF5: Parameterized\nSQL",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF5: Parameterized\nSQL",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.45
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF5: Parameterized\nSQL",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df5",
+            "source": {
+              "cell": "proc-p1"
+            },
+            "target": {
+              "cell": "store-d2"
+            },
+            "vertices": [
+              {
+                "x": 1022,
+                "y": 632
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "DF6: Signed Audit\nEvents",
+                    "fill": "#000000",
+                    "fontSize": 18.5,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "DF6: Signed Audit\nEvents",
+                    "fill": "#000000",
+                    "fontSize": 18.5
+                  },
+                  "labelBody": {
+                    "ref": "labelText",
+                    "refX": -7,
+                    "refY": -4,
+                    "refWidth": "100%",
+                    "refWidth2": 14,
+                    "refHeight": "100%",
+                    "refHeight2": 8,
+                    "fill": "#ffffff",
+                    "stroke": "#000000",
+                    "strokeWidth": 1.1,
+                    "rx": 3,
+                    "ry": 3
+                  }
+                },
+                "position": 0.45
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "DF6: Signed Audit\nEvents",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df6a",
+            "source": {
+              "cell": "proc-p2"
+            },
+            "target": {
+              "cell": "store-d3"
+            },
+            "vertices": [
+              {
+                "x": 1022,
+                "y": 812
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#000000",
+                "strokeWidth": 1.8,
+                "targetMarker": {
+                  "name": "block",
+                  "fill": "#000000",
+                  "stroke": "#000000"
+                },
+                "strokeDasharray": ""
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "labels": [
+              {
+                "markup": [
+                  {
+                    "tagName": "rect",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
+                "attrs": {
+                  "labelText": {
+                    "text": "",
+                    "fill": "transparent",
+                    "fontSize": 1,
+                    "textAnchor": "middle",
+                    "textVerticalAnchor": "middle"
+                  },
+                  "text": {
+                    "text": "",
+                    "fill": "transparent",
+                    "fontSize": 1
+                  },
+                  "labelBody": {
+                    "fill": "transparent",
+                    "strokeWidth": 0
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "connector": "rounded",
+            "data": {
+              "type": "tm.Flow",
+              "name": "",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "isTrustBoundary": false
+            },
+            "id": "flow-df6b",
+            "source": {
+              "cell": "proc-p3"
+            },
+            "target": {
+              "cell": "store-d3"
+            },
+            "vertices": [
+              {
+                "x": 1302,
+                "y": 490
+              },
+              {
+                "x": 1820,
+                "y": 490
+              },
+              {
+                "x": 1820,
+                "y": 812
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Dr. Joshua Dwight",
+    "threatTop": 8
+  }
+}

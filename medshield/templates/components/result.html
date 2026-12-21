@@ -1,0 +1,10 @@
+{% if action_result %}
+  <div class="result-box">
+    <strong>Last Action Outcome ({{ mode | upper }} MODE):</strong>
+    {% if mode == 'vulnerable' and allow_raw_echo %}
+      <div>{{ action_result | safe }}</div>
+    {% else %}
+      <div>{{ action_result }}</div>
+    {% endif %}
+  </div>
+{% endif %}

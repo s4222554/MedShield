@@ -1,0 +1,32 @@
+<section class="card">
+  <h3>4. Cross-Site Scripting (Stored, Reflected, &amp; DOM XSS)</h3>
+  <div class="cia">CIA+ Services: Confidentiality, Integrity, Authentication (Nonce CSP + HttpOnly)</div>
+
+  <form method="get" action="/">
+    <input type="hidden" name="mode" value="{{ mode }}">
+    <label>Reflected Search Query:</label>
+    <input name="q" value="&lt;script&gt;alert('Reflected_XSS_Cookie=' + document.cookie)&lt;/script&gt;">
+    <button type="submit" class="preset-atk">Search Clinical Notes</button>
+  </form>
+
+  <form method="post" action="/action/note?mode={{ mode }}" class="form-spaced">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <input type="hidden" name="patient_code" value="PAT-1001">
+    <label>Add Doctor Clinical Note (Stored XSS Test):</label>
+    <input name="note_body" value="&lt;img src=x onerror=alert('Stored_XSS')&gt;">
+    <button type="submit" class="preset-atk">Save Clinical Note</button>
+  </form>
+
+  <div class="notes-panel">
+    <strong>Stored Notes for PAT-1001:</strong>
+    <ul>
+      {% for patient_code, author, body in notes %}
+        {% if mode == 'vulnerable' %}
+          <li>{{ patient_code }} ({{ author }}): {{ body | safe }}</li>
+        {% else %}
+          <li>{{ patient_code }} ({{ author }}): {{ body }}</li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</section>

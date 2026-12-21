@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}MedShield Hospital EHR Security Console{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/header.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/cards.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/forms.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tables.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile.css') }}">
+</head>
+<body data-mode="{{ mode }}">
+  {% include "components/header.html" %}
+
+  <main class="page-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script
+    nonce="{{ csp_nonce }}"
+    src="{{ url_for('static', filename='js/console.js') }}"
+    defer
+  ></script>
+</body>
+</html>

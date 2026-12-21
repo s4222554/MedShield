@@ -1,0 +1,29 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table-scroll table {
+  min-width: 680px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 6px 8px;
+}
+
+th {
+  background: #F0EFEA;
+}
+
+tbody tr:nth-child(even) {
+  background: #F7F6F2;
+}

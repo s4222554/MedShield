@@ -1,0 +1,11 @@
+body {
+  font-family: Calibri, "Segoe UI", sans-serif;
+  background: #F7F6F2;
+  color: #141416;
+  margin: 0;
+  padding: 22px 34px;
+}
+
+.page-content {
+  display: block;
+}

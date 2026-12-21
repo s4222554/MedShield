@@ -1,0 +1,17 @@
+<section class="card">
+  <h3>5. Login Rate Limiting &amp; ML Phishing Link Screening</h3>
+  <div class="cia">CIA+ Services: Authentication, Availability, Confidentiality (Least Agency)</div>
+
+  <form method="post" action="/action/bruteforce?mode={{ mode }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Credential Stuffing Burst (25 Automated Guesses, Real Password at #18):</label><br>
+    <button type="submit" class="preset-atk">Run 25-Attempt Password Spray</button>
+  </form>
+
+  <form method="post" action="/action/phish?mode={{ mode }}" class="form-spaced-md">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>External Clinic Referral URL (Logistic Regression 30-Feature Check):</label>
+    <input name="referral_url" value="http://198.51.100.42/@login-medshield-verify.tk/reset">
+    <button type="submit" class="preset-atk">Screen Referral Link</button>
+  </form>
+</section>

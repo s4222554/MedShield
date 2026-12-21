@@ -1,0 +1,50 @@
+input,
+select,
+textarea {
+  width: 96%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #F7F6F2;
+  color: #141416;
+  padding: 7px 9px;
+  margin: 4px 0 8px 0;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+button,
+.preset {
+  background: #141416;
+  color: #FFFFFF;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 6px;
+  margin-top: 3px;
+}
+
+.preset-atk {
+  background: #7F1D1D;
+}
+
+.form-spaced-sm {
+  margin-top: 6px;
+}
+
+.form-spaced {
+  margin-top: 8px;
+}
+
+.form-spaced-md {
+  margin-top: 10px;
+}
+
+.inline-form {
+  display: inline;
+}

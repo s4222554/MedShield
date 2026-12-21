@@ -1,0 +1,44 @@
+<section class="card">
+  <h3>Novel Contribution: SHA3-256 Hash-Linked &amp; RSA-2048 Digitally Signed Security Audit Ledger</h3>
+  <div class="cia">CIA+ Services: Integrity, Accountability, Nonrepudiation | Status: {{ chain_status }}</div>
+
+  <form method="post" action="/action/verify_log?mode={{ mode }}" class="inline-form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button type="submit">Verify Cryptographic Hash &amp; RSA Chain</button>
+  </form>
+  <form method="post" action="/action/tamper_log?mode={{ mode }}" class="inline-form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button type="submit" class="preset-atk">Simulate Insider SQLite Row Modification</button>
+  </form>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Seq</th>
+          <th>Timestamp</th>
+          <th>Actor</th>
+          <th>Layer</th>
+          <th>Event</th>
+          <th>Detail</th>
+          <th>SHA3-256</th>
+          <th>RSA-2048 Sig</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in audit_rows %}
+          <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td>{{ row[5] }}</td>
+            <td>{{ row[6] }}...</td>
+            <td>{{ row[7] }}...</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

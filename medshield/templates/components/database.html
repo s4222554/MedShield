@@ -1,0 +1,17 @@
+<section class="card">
+  <h3>3. SQL Injection &amp; Field-Level Fernet AES Encryption</h3>
+  <div class="cia">CIA+ Services: Authentication, Authorization, Confidentiality, Integrity</div>
+
+  <form method="post" action="/action/sqli?mode={{ mode }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Patient EHR Code Lookup (Parameterized + Read-Only Authorizer + AES):</label>
+    <input name="patient_query" value="PAT-0000' UNION SELECT username, role, plain_demo_secret FROM staff_users --">
+    <button type="submit" class="preset-atk">Execute SQLite Query</button>
+  </form>
+
+  <form method="post" action="/action/sqli?mode={{ mode }}" class="form-spaced-sm">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <input type="hidden" name="patient_query" value="PAT-1001">
+    <button type="submit">Authorized AES Decrypt (PAT-1001)</button>
+  </form>
+</section>

@@ -1,0 +1,15 @@
+<header class="topbar">
+  <div class="topbar-brand">
+    <div class="kicker">MEDSHIELD HOSPITAL EHR PORTAL &middot; DEFENSE IN DEPTH</div>
+    <div class="title">Interactive Security Mechanisms &amp; CIA+ Demonstration Console</div>
+  </div>
+  <div class="topbar-actions">
+    {% if mode == 'vulnerable' %}
+      <span class="badge-vuln">ACTIVE: VULNERABLE MODE</span>
+      <a class="switch-link" href="/secure">Switch to Secure Mode &rarr;</a>
+    {% else %}
+      <span class="badge-sec">ACTIVE: SECURE MODE (CASTLE APPROACH)</span>
+      <a class="switch-link" href="/vulnerable">Switch to Vulnerable Mode &rarr;</a>
+    {% endif %}
+  </div>
+</header>

@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}
+  MedShield Hospital EHR Security Console ({{ mode | upper }} MODE)
+{% endblock %}
+
+{% block content %}
+  {% include "components/banner.html" %}
+  {% include "components/result.html" %}
+
+  <div class="grid">
+    {% include "components/device_files.html" %}
+    {% include "components/database.html" %}
+    {% include "components/xss.html" %}
+    {% include "components/auth_phishing.html" %}
+  </div>
+
+  {% include "components/audit.html" %}
+{% endblock %}
