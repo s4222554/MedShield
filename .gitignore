@@ -16,8 +16,7 @@ patient_labs/
 hospital_secrets/
 
 # Editor and operating-system files
-.vscode/*
-!.vscode/settings.json
+.vscode/
 .idea/
 .DS_Store
 Thumbs.db
